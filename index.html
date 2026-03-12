@@ -9,18 +9,22 @@
     <link rel="stylesheet" href="otherStyles.css" />
   </head>
   <body class="M-0 P-0">
-    <div class="D-f Jc-c Ai-c H100vh W100%">
+    <div>
+      npx mlut -i style.scss -o styles.css --content 'index.html' --minify
+      --watch
+    </div>
+    <div class="D-f Jc-c Ai-c H100vh W100p">
       <div
-        class="D-f Fld-c Gap64 W450 Bd4;solid;#ec5a96 Bdrd12 Bgc#fff P5 Ps Ov-h"
+        class="D-f Fld-c Gap16u W450 Bd1u;s;#ec5a96 Bdrd3u Bgc#fff P5 Ps Ov-h"
       >
-        <div class="M120;8%;0 P20 Txa Bd4;solid;#ec5a96 Bdrd12">
+        <div class="M120;8%;0 P5u Txa Bd1u;s;#ec5a96 Bdrd3u">
           <span class="Fns30 Fnw-b C#4b4c4e">Краткий и строгий нейминг</span>
         </div>
         <span class="Fns34 Fnw-b Txa C#4b4c4e"
           >Если вы знаете CSS - вы почти знаете
           <span class="C#ec5a96">mlut</span></span
         >
-        <div class="D-f Fld-c Ai-st Gap20 Fns24 Pl10 Pr10 C#4b4c4e">
+        <div class="D-f Fld-c Ai-st Gap5u Fns6u Pl10 Pr10 C#4b4c4e">
           <span><span class="C#ec5a96">Fnw-b =></span> font-weight: bold</span>
           <span><span class="C#ec5a96">Bdrd4 =></span> border-radius: 4px</span>
           <span
@@ -28,42 +32,46 @@
           >
         </div>
         <div class="D-f Jc-sb Ai-c M0;20;80">
-          <button class="P8 Fns20 Bgc-transparent Bdrd12 Ps Ov-h btn"><span class="Ps Mibm-difference C#fff">Подробнее</span></button>
+          <button class="P8 Fns20 Bgc-transparent Bd-n Bdrd12">
+            <span class="C#ec5a96_h Cs">Подробнее</span>
+          </button>
           <button
-            class="W42 H38 P0 Bd2;solid;transparent Bgc-transparent Cs"
+            class="W36 H36 P0 Bd-n Bgc-transparent Cs"
             type="button"
           >
             <svg
-              class="like-icon"
+              id="like"
+              width="800px"
+              height="800px"
+              viewBox="0 0 24 24"
+              fill="transparent"
               xmlns="http://www.w3.org/2000/svg"
-              fill="none"
-              viewBox="0 0 39 36"
+              class="like"
             >
-              <g class="heart">
-                <path
-                  class="contour"
-                  fill="var(--contour-heart-color)"
-                  d="M12 6H9v3h3V6Zm3 0h-3v3h3V6ZM9 9H6v3h3V9Zm0 3H6v3h3v-3Zm0 3H6v3h3v-3Zm9-9h-3v3h3V6Zm-6 12H9v3h3v-3Zm3 3h-3v3h3v-3Zm3 3h-3v3h3v-3Zm9-18h3v3h-3V6Zm-3 0h3v3h-3V6Zm6 3h3v3h-3V9Zm0 3h3v3h-3v-3Zm0 3h3v3h-3v-3Zm-9-9h3v3h-3V6Zm6 12h3v3h-3v-3Zm-3 3h3v3h-3v-3Zm-3 3h3v3h-3v-3Zm0 3h-3v3h3v-3Zm0-18h-3v3h3V9Z"
-                />
-                <path
-                  class="main-body"
-                  fill="none"
-                  d="M12 9H9v3h3V9Zm3 3h-3v3h3v-3Zm3-3h-3v3h3V9Zm-6 6H9v3h3v-3Zm3 0h-3v3h3v-3Zm0 3h-3v3h3v-3Zm3-6h-3v3h3v-3Zm0 9h-3v3h3v-3Zm0-3h-3v3h3v-3Zm9-9h3v3h-3V9Zm-3 0h3v3h-3V9Zm3 3h3v3h-3v-3Zm-3 0h3v3h-3v-3Zm-3-3h3v3h-3V9Zm6 6h3v3h-3v-3Zm-3 0h3v3h-3v-3Zm0 3h3v3h-3v-3Zm-3-6h3v3h-3v-3Zm0 9h3v3h-3v-3Zm0-3h3v3h-3v-3Zm0 3h-3v3h3v-3Zm0 3h-3v3h3v-3Z"
-                />
-                <path
-                  class="core"
-                  fill="none"
-                  d="M18 15h-3v3h3v-3Zm3 0h3v3h-3v-3Zm0 0h-3v3h3v-3Zm0-3h-3v3h3v-3Zm0 6h-3v3h3v-3Z"
-                />
-              </g>
+              <path
+                d="M7 3C4.23858 3 2 5.21619 2 7.95C2 10.157 2.87466 15.3947 11.4875 20.6903C11.7994 20.8821 12.2006 20.8821 12.5125 20.6903C21.1253 15.3947 22 10.157 22 7.95C22 5.21619 19.7614 3 17 3C14.2386 3 12 6 12 6C12 6 9.76142 3 7 3Z"
+                stroke="#000000"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
             </svg>
           </button>
         </div>
-        <div class="W50 H50 Bgc#b66dff O0.5 triangle Tf-rotate(45deg) Ps-a T30 L20"></div>
-        <div class="W400 H200 Bgc#99e472 O0.5 oval Tf-rotate(-15deg) Ps-a T-100 L120"></div>
-        <div class="W75 H50 Bgc#438fff O0.5 trapezoid Tf-rotate(10deg) Ps-a T60 L80"></div>
-        <div class="W600 H300 Bgc#e87200 O0.5 oval Tf-rotate(-5deg) Ps-a B-190 R-20"></div>
+        <div
+          class="W30 H30 Bgc#b66dff O0.5 Bdrd50p Ps-a T30 L20 O1_h"
+        ></div>
+        <div
+          class="W400 H200 Bgc#99e472 O0.5 Bdrd50p Tf-rotate(-15deg) Ps-a T-100 L120 O1_h"
+        ></div>
+        <div
+          class="W75 H40 Bgc#438fff O0.5 Bdrd50p Tf-rotate(10deg) Ps-a T60 L60 O1_h"
+        ></div>
+        <div
+          class="W400 H200 Bgc#ffff00 O0.5 Bdrd50p Tf-rotate(-5deg) Ps-a B-120 R 20 O1_h"
+        ></div>
       </div>
     </div>
+    <script src="./like.js"></script>
   </body>
 </html>
